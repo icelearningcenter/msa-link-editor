@@ -15,7 +15,8 @@ Hosted via GitHub Pages: **https://icelearningcenter.github.io/msa-link-editor/*
 ## How it works
 
 - It's a single static `index.html` — plain HTML + vanilla JavaScript, no
-  build step, no server, no dependencies.
+  build step, no server. The one outside request is for the Inter font from
+  Google Fonts; opened offline, the page falls back to the system font.
 - Everything runs in the browser. **Nothing is stored or sent anywhere.**
   Any customer data only ever lives momentarily in the open browser tab.
 - Decoding uses `decodeURIComponent`; re-encoding uses `encodeURIComponent`.
@@ -27,6 +28,12 @@ Hosted via GitHub Pages: **https://icelearningcenter.github.io/msa-link-editor/*
 
 Just edit `index.html` and push to the default branch — GitHub Pages
 redeploys automatically. Open the file locally (double-click) to test offline.
+
+The top bar and footer follow the ICE web tool standard
+([`web-tool-style.md`](https://github.com/icelearningcenter/hub/blob/main/docs/web-tool-style.md)
+in the hub repo). The `<style id="bar-css">` block is an unchanged copy of hub's
+`web-bar/bar.css`. Nothing here detects a stale copy, so paste the new version
+over that block whenever hub's changes.
 
 ## Related
 
